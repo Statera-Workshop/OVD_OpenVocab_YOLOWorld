@@ -1,0 +1,16 @@
+{
+ "name": "ovd_yoloworld",
+ "group": "OVD",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "better than the trivial reference",
+ "metric": "AP50 (11-pt)",
+ "value": 0.6442,
+ "chance": 0.0,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.004,
+ "gpu": "1",
+ "date": "2026-12-14 15:45",
+ "notes": "car 0.641, pedestrian 0.648; 50 test frames; boxes from GT instance masks"
+}
